@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/comm.css">
+    <link rel="stylesheet" href="../css/add.css"/>
+</head>
+<body>
+    
+    <h3 class="title">新增员工信息</h3>
+    <div class="addpane">
+        <p>
+            <!-- id:页面的唯一元素，方便用JavaScript访问 -->
+            <span>姓名</span>
+            <input type="text" placeholder="请输入姓名" id="ename"/>
+        </p>
+        <p>
+            <span>年龄</span>
+            <input type="text" placeholder="请输入" id="eage"/>
+        </p>
+        <p>
+            <span>性别</span>
+            <input title="male" type="radio" name="gender" value="男"/>
+            <a>男</a>
+            <input title="female" type="radio" name="gender" value="女"/>
+            <a>女</a>
+        </p>
+        <p>
+            <span>身高</span>
+            <input type="text" placeholder="请输入身高" id="eheight"/>
+        </p>
+        <p>
+            <span>联系方式</span>
+            <input type="text" placeholder="请输入联系方式" id="econnect"/>
+        </p>
+        <p>
+            <span>入职时间</span>
+            <input type="date" placeholder="请选择入职时间" id="edate"/>
+        </p>
+        <p>
+            <span>部门</span>
+            <select title="edepartment" class="form-control" required id="edepartment">
+                <option value="无" disabled selected>请选择部门</option>
+                <option value="研发部">研发部</option>
+                <option value="营销部">营销部</option>
+                <option value="运维部">运维部</option>
+            </select>
+        </p>
+        <p>
+            <span>职务</span>
+            <select title="epost" class="form-control" required id="epost">
+                <option value="无" disabled selected>请选择职务</option>
+                <option value="Java开发">Java开发</option>
+                <option value="前端开发">前端开发</option>
+                <option value="UI设计">UI设计</option>
+            </select>
+        </p>
+        <p>
+            <input type="button" value="添加" class="addBut" id="addBut"/>
+        </p>
+    </div>
+    <script src="../util/comm.js"></script>
+    <script src="../js/addemployees.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/comm.css">
+    <link rel="stylesheet" href="../css/list.css"/>
+</head>
+<body>
+    <h3 class="title">管理员列表</h3>
+    <!-- 查询 -->
+    <div class="querypane" >
+        <span>用户名</span>
+        <input type="text" placeholder="请输入用户名" class="inputtxt" id="loginname"/> 
+        <span>姓名</span>
+        <input type="text" placeholder="姓名" class="inputtxt" id="relname"/>
+        <span>状态</span>
+        <select title="listitem" class="listitem" id="mystate">
+            <option value="0">请选择状态</option>
+            <option value="1">启用</option>
+            <option value="2">禁用</option>
+        </select>
+        <input type="button" value="查询" class="query" id="querybut"/>
+        <input type="button" value="显示全部" class="query" id="queryallbut"/>
+
+    </div>
+    <!-- 信息显示 -->
+     <table class="cmstab" cellspacing="0">
+        <thead>
+            <tr>
+                <td>序号</td>
+                <td>用户名</td>
+                <td>姓名</td>
+                <td>年龄</td>
+                <td>状态</td>
+                <td>注册时间</td>
+                <td>操作</td>
+            </tr>
+        </thead>
+        <tbody id="adminpane">
+        </tbody>
+     </table>
+     <script src="../util/comm.js"></script>
+     <script src="../js/listadmin.js"></script>
+    </body>
+</html>

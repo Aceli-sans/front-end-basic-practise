@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/comm.css">
+    <link rel="stylesheet" href="../css/list.css"/>
+</head>
+<body>
+    <h3 class="title">考勤信息列表</h3>
+    <!-- 查询 -->
+    <div class="querypane" >
+        <label>
+            <span>员工</span>
+            <input type="text" placeholder="请输入员工" class="inputtxt" id="loginname"/> 
+        </label>
+        <label>
+            <span>考勤状态</span>
+            <select class="form-control" required id="state">
+                <option value="无" disabled selected>请选择考勤状态</option>
+                <option value="正常">正常</option>
+                <option value="迟到">迟到</option>
+                <option value="早退">早退</option>
+                <option value="旷工">旷工</option>
+                <option value="病假">病假</option>
+            </select>
+        </label>
+        
+        <!-- <span>考勤时间</span>
+            <input type="text" placeholder="起始时间" class="inputtxt" id="start"/> 
+            <input type="text" placeholder="结束时间" class="inputtxt" id="end"/>  -->
+        <input type="button" value="查询" class="query" id="querybut"/>
+        <input type="button" value="显示全部" class="query" id="queryallbut"/>
+    </div>
+    <!-- 信息显示 -->
+     <table class="cmstab" cellspacing="0">
+        <thead>
+            <tr>
+                <td>序号</td>
+                <td>员工</td>
+                <td>考勤状态</td>
+                <td>考勤时间</td>
+                <td>备注</td>
+                <td>操作</td>
+            </tr>
+        </thead>
+        <tbody id="attendpane">
+            <!-- <tr>
+                <td>1</td>
+                <td>张三</td>
+                <td>迟到</td>
+                <td>2023-05-12 09:12:38</td>
+                <td>上班迟到</td>
+                <td>
+                    <a class="del">删除</a>
+                </td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>李四</td>
+                <td>缺勤</td>
+                <td>2023-05-12 19:11:04</td>
+                <td>缺勤一天</td>
+                <td>
+                    <a class="del">删除</a>
+                </td>
+            </tr> -->
+        </tbody>
+     </table>
+     <script src="../util/comm.js"></script>
+     <script src="../js/listattend.js"></script>
+</body>
+</html>

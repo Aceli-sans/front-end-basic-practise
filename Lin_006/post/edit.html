@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>职务信息管理</title>
+    <link rel="stylesheet" href="../css/comm.css"/>
+    <link rel="stylesheet" href="../css/add.css"/>
+</head>
+<body>
+    <h3 class="title">编辑职务信息</h3>
+    <div class="addpane">
+        <p>
+            <!-- id:页面的唯一元素，方便用JavaScript访问 -->
+            <span>职务名称</span>
+            <input type="text" placeholder="请输入职务名称" id="PositionName"/>
+        </p>
+        <p>
+            <span>备注</span>
+            <input type="text" placeholder="请输入备注" id="information"/>
+        </p>
+        <p>
+            <input type="button" value="更改" class="addBut" id="addBut"/>
+        </p>
+    </div>
+    <script src="../util/comm.js"></script>
+    <script src="../js/editpost.js"></script>
+</body>
+</html>

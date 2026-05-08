@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/comm.css">
+    <link rel="stylesheet" href="../css/list.css"/>
+</head>
+<body>
+    <h3 class="title">员工信息列表</h3>
+    <!-- 查询 -->
+    <div class="querypane" >
+        <span>姓名</span>
+        <input type="text" placeholder="请输入姓名" class="inputtxt" id="sname"/> 
+        <span>性别</span>
+        <input type="text" placeholder="请输入性别" class="inputtxt" id="sgender"/>
+        <span>部门</span>
+            <select title="depart-select" class="form-control" required id="depart-select">
+                <option value="无" disabled selected>请选择部门</option>
+                <option value="研发部">研发部</option>
+                <option value="营销部">营销部</option>
+                <option value="运维部">运维部</option>
+            </select>
+        <span>职务</span>
+            <select title="post-select" class="form-control" required id="post-select">
+                <option value="无" disabled selected>请选择职务</option>
+                <option value="Java开发">Java开发</option>
+                <option value="前端开发">前端开发</option>
+                <option value="UI设计">UI设计</option>
+            </select>
+        <input type="button" value="查询" class="query" id="querybut"/>
+        <input type="button" value="显示全部" class="query" id="queryallbut"/>
+    </div>
+    <!-- 信息显示 -->
+     <table class="cmstab" cellspacing="0">
+        <thead>
+            <tr>
+                <td>序号</td>
+                <td>姓名</td>
+                <td>年龄</td>
+                <td>性别</td>
+                <td>身高</td>
+                <td>联系方式</td>
+                <td>入职时间</td>
+                <td>部门</td>
+                <td>职务</td>
+                <td>操作</td>
+            </tr>
+        </thead>
+        <tbody id="employeespane">
+        </tbody>
+     </table>
+     <script src="../util/comm.js"></script>
+     <script src="../js/listemployees.js"></script>
+</body>
+</html>

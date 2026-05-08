@@ -1,0 +1,61 @@
+.calcinfo{
+    overflow: hidden;
+    width:90%;
+    margin-left: 30px;
+}
+.calcinfo div{
+    width: 23%;
+    margin-right: 1%;
+    float:left;
+    color: white;
+    border-radius: 5px;
+    padding: 5px;
+    font-size: 13px;
+}
+.calcinfo div:first-child{
+    background-color: #419eff;
+}
+.calcinfo div:nth-child(2){
+    background-color: #e6a23a;
+}
+.calcinfo div:nth-child(3){
+    background-color: #67c23a;
+}
+.calcinfo div:last-child{
+    background-color: #909399;
+}
+
+.subtitle{
+    display: flex;
+    justify-content: space-between;
+}
+.imme{
+    width: 40px;
+    height: 20px;
+    background-color: white;
+    border-radius: 5px;
+    display: inline-block;
+    text-align: center;
+    line-height: 20px;
+    color:#429488;
+}
+.num{
+    text-align: center;
+    font-size: 18px;
+    margin: 12px 0px;
+}
+.calcchart{
+    height: 300px;
+    width:90%;
+    margin-left: 30px;
+    margin-top: 20px;
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+#chart1,#chart2{
+    width:48%;
+    height:300px;
+    margin-right: 1%;
+    /* border:1px solid red; */
+    float: left;
+}

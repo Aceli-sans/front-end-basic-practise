@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登陆页面</title>
+    <!--公共样式-->
+    <link rel="stylesheet" href="./css/comm.css"/>
+    <!-- 登录样式 -->
+    <link rel="stylesheet" href="./css/login.css"/>
+</head>
+<body>
+    <div class="loginmain">
+        <h1>后台管理系统</h1>
+        <form>
+            <p class="logininfo">
+                <span><img title="img" src="./imgs/user.svg" class="uimg"/></span>
+                <span>
+                    <input 
+                    type="text" 
+                    placeholder="请输入用户名" 
+                    class="inputtxt"
+                    name="unname"
+                    value="admin"
+                    id="uname"
+                    />
+                </span>
+            </p>
+            
+            <p class="logininfo">
+                <span><img title="img" src="./imgs/password.svg" class="uimg"/></span>
+                <span>
+                    <input 
+                    type="password" 
+                    placeholder="请输入密码" 
+                    class="inputtxt"
+                    name="upass"
+                    value="123"
+                    id="upass"
+                    />
+                </span>
+            </p>
+
+             <p class="logininfo">
+                <input type="button" value="登录" class="butsty" onclick="login()"/>
+                <input type="submit" value="取消" class="butsty"/>
+                <!-- 链接元素 -->
+                <a href="register.html">立即注册</a>
+            </p>
+
+        </form>
+    </div>
+    <script src="util/comm.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>

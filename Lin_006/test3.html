@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const getResult=(age)=>{
+            return new Promise((resolve,reject)=>{
+                if(age > 0){
+                    resolve("正确");
+                }else{
+                    reject("错误");
+                }
+
+            })
+        }
+        // getResult(10)
+        // // then:
+        // .then((rsp)  {
+        //     console.log("结果",rsp );
+        // })
+        // // catch
+        // .catch((err)=>{
+        //     console.log("结果",err);
+        // })
+
+        //async await
+        const getVal=(a1)=>{
+            try{
+                let result=await getResult(10);
+                console.log(err);
+            } catch(err){
+                console.log(err);
+            }
+        }
+    </script>
+</body>
+</html>

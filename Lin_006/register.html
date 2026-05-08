@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/comm.css">
+    <link rel="stylesheet" href="css/add.css"/>
+</head>
+<body>
+    
+    <h3 class="title">注册管理员</h3>
+    <div class="addpane">
+        <p>
+            <!-- id:页面的唯一元素，方便用JavaScript访问 -->
+            <span>用户名</span>
+            <input type="text" placeholder="请输入用户名" id="uname"/>
+        </p>
+        <p>
+            <span>密码</span>
+            <input type="password" placeholder="请输入密码" id="upass"/>
+        </p>
+        <p>
+            <span>确认密码</span>
+            <input type="password" placeholder="请输入确认密码" id="confirmPass"/>
+        </p>
+        <p>
+            <span>姓名</span>
+            <input type="text" placeholder="请输入姓名" id="realname"/>
+        </p>
+        <p>
+            <span>年龄</span>
+            <input type="text" placeholder="请输入年龄" id="uage"/>
+        </p>
+        <p>
+            <span>头像</span>
+            <input type="file" placeholder="头像" id="usericon"/>
+            <span class="uploadpic">
+                <!-- <img src="../imgs/云下载.svg" class="u-icon"/>上传图片</span> -->
+                 <a class="myfile">上传图片</a></span>
+        </p>
+        <p>
+            <input type="button" value="添加" class="addBut" id="addBut"/>
+        </p>
+    </div>
+    <!-- 文件中引入js文件 -->
+    <script src="util/comm.js"></script>
+    <script src="js/addadmin.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+.querypane,.cmstab{
+    margin-left: 20px;
+
+}
+.inputtxt,.listitem{
+    width: 180px;
+    height: 36px;
+    border: 1px solid #ccc;
+    margin-left: 5px;
+    padding-left: 18px;
+    outline: none;
+    margin-right: 20px;
+}
+.query{
+    width: 66px;
+    height: 36px;
+    background-color: #1e9fff;
+    color:white;
+    border: none;
+}
+.cmstab{
+    border: 1px solid #ccc;
+    margin-top: 20px;
+    border-collapse: collapse;
+    width: 90%;
+}
+.cmstab td{
+    line-height: 40px;
+    border: 1px solid #ccc;
+    padding-left: 12px;
+    font-size: 12px;
+    color: #5f5f5f;
+}
+.edit,.del,.resetpass{
+    height: 26px;
+    display: inline-block;
+    text-align: center;
+    line-height: 26px;
+    color: white;
+    padding: 0px 10px;
+    margin-right: 10px;
+}
+.edit{
+    background-color: #1e9fff;
+}
+.del{
+    background-color: #ff5722;
+}
+.resetpass{
+    background-color: #ffb800;
+}
+.form-control{
+    margin-right: 15px;
+    padding: 9px;
+    color: #999;
+    width: 200px;
+    line-height: 40px;
+    border: 1px solid #ccc; 
+
+    padding-left: 10px;
+    /*清除点击后的黑色边框 */
+    outline: none;
+}

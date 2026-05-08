@@ -1,0 +1,18 @@
+*{
+    /* 外边距 */
+    margin: 0;
+    /* 内边距 */
+    padding: 0;
+    /* 宽度=padding+内容宽度+border宽度*/
+    box-sizing: border-box;
+
+
+}
+
+.title{
+    color:#009688;
+    font-size: 20px;
+    padding: 20px;
+    border-bottom:1px  solid #ccc;
+    margin-bottom: 20px;
+}

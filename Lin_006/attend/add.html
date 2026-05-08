@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/comm.css">
+    <link rel="stylesheet" href="../css/add.css"/>
+</head>
+<body>
+    
+    <h3 class="title">新增考勤信息</h3>
+    <div class="addpane">
+        <p>
+            <!-- id:页面的唯一元素，方便用JavaScript访问 -->
+            <span>考勤员工</span>
+            <input type="text" placeholder="请输入用户名" class="inputtxt" id="employees"/> 
+        </p>
+        <p>
+            <span>考勤状态</span>
+            <input title="normal" type="radio" name="state" value="正常"/>
+            <a>正常</a>
+            <input title="late" type="radio" name="state" value="迟到"/>
+            <a>迟到</a>
+            <input title="leave early" type="radio" name="state" value="早退"/>
+            <a>早退</a>
+            <input title="absenteeism" type="radio" name="state" value="旷工"/>
+            <a>旷工</a>
+            <input title="sick" type="radio" name="state" value="病假"/>
+            <a>病假</a>
+        </p>
+        <p>
+            <span>备注</span>
+            <input type="text" placeholder="请输入备注" id="remark"/>
+        </p>
+        <p>
+            <input type="button" value="添加" class="addBut" id="addBut"/>
+        </p>
+    </div>
+    <script src="../util/comm.js"></script>
+    <script src="../js/addattend.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/comm.css">
+    <link rel="stylesheet" href="../css/list.css"/>
+</head>
+<body>
+    <h3 class="title">部门信息列表</h3>
+    <!-- 查询 -->
+    <div class="querypane" >
+        <span>部门名称</span>
+        <input type="text" placeholder="请输入部门名称" class="inputtxt" id="department"/> 
+        <span>部门位置</span>
+        <input type="text" placeholder="请输入部门位置" class="inputtxt" id="location"/>
+        <input type="button" value="查询" class="query" id="querybut"/>
+        <input type="button" value="显示全部" class="query" id="queryallbut"/>
+
+    </div>
+    <!-- 信息显示 -->
+     <table class="cmstab" cellspacing="0">
+        <thead>
+            <tr>
+                <td>序号</td>
+                <td>部门名称</td>
+                <td>部门位置</td>
+                <td>负责人</td>
+                <td>操作</td>
+            </tr>
+        </thead>
+        <tbody id="departpane">
+        </tbody>
+     </table>
+     <script src="../util/comm.js"></script>
+     <script src="../js/listdepartment.js"></script>
+</body>
+</html>

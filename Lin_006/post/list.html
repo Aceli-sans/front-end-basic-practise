@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/comm.css">
+    <link rel="stylesheet" href="../css/list.css"/>
+</head>
+<body>
+    <h3 class="title">职务信息列表</h3>
+    <!-- 查询 -->
+    <div class="querypane" >
+        <span>职务名称</span>
+        <input type="text" placeholder="请输入职务名称" class="inputtxt" id="postname"/>
+        <input type="button" value="查询" class="query" id="querybut"/>
+        <input type="button" value="显示全部" class="query" id="queryallbut"/>
+
+    </div>
+    <!-- 信息显示 -->
+     <table class="cmstab" cellspacing="0">
+        <thead>
+            <tr>
+                <td>序号</td>
+                <td>职务名称</td>
+                <td>创建日期</td>
+                <td>备注</td>
+                <td>操作</td>
+            </tr>
+        </thead>
+        <tbody id="postpane">
+            <!-- <tr>
+                <td>1</td>
+                <td>Java程序员</td>
+                <td>2023-05-12</td>
+                <td>Java工程师</td>
+                <td>
+                    <a class="edit">编辑</a>
+                    <a class="del">删除</a>
+                </td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>销售经理</td>
+                <td>2023-05-12</td>
+                <td>销售部经理</td>
+                <td>
+                    <a class="edit">编辑</a>
+                    <a class="del">删除</a>
+                </td>
+            </tr> -->
+        </tbody>
+     </table>
+     <script src="../util/comm.js"></script>
+     <script src="../js/listpost.js"></script>
+</body>
+</html>

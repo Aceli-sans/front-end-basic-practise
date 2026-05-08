@@ -1,0 +1,92 @@
+.addpane{
+    margin-left: 20px;
+}
+.addpane p{
+    margin-bottom: 15px;
+}
+.addpane span{
+    width: 100px;
+    display: inline-block;
+    /* 文字对齐，向右 */
+    text-align: right;
+}
+.addpane  input[type="text"],.addpane  input[type="password"]{
+    width: 280px;
+    line-height: 40px;
+    border: 1px solid #ccc; 
+    margin-left: 5px;
+    padding-left: 10px;
+    /*清除点击后的黑色边框 */
+    outline: none;
+}
+#usericon{
+    display:none;
+}
+.addpane .uploadpic{
+    display: inline-block;
+    width: 120px;
+    height: 38px;
+    background-color: #1e9fff;
+    color: white;
+    margin-left: 5px;
+    text-align: center;
+    line-height: 38px;
+    padding-left: 10px;
+}
+/* 选择员工 */
+input[type="date"] {
+    background-image: none !important;
+    width: 200px;
+    line-height: 40px;
+    border: 1px solid #ccc; 
+    margin-left: 5px;
+    padding-left: 10px;
+    /*清除点击后的黑色边框 */
+    outline: none;
+}
+input[type="radio"]{
+    margin-left: 10px;
+    width: 12px;
+    height: 12px;
+}
+.addpane .u-icon{
+    width: 20px;
+    height: 20px;
+    visibility: middle;
+
+}
+.addpane .myfile{
+    position: relative;
+}
+/* 云下载 */
+.addpane .myfile::before{
+    content: "";
+    background-image: url("../css/云下载.svg");
+    width: 20px;
+    height: 20px;
+    background-size: cover;
+    position: absolute;
+    left: -19px;
+    top: 2px;
+}
+/* 按钮样式 */
+.addBut{
+    width:180px;
+    height: 38px;
+    background-color: #009688;
+    color: white;
+    margin-left: 110px;
+    letter-spacing: 10px;
+    border: none;
+}
+.form-control{
+    padding: 12px;
+    color: #999;
+    width: 200px;
+    line-height: 40px;
+    border: 1px solid #ccc; 
+    margin-left: 5px;
+    padding-left: 10px;
+    /*清除点击后的黑色边框 */
+    outline: none;
+}

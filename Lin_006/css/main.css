@@ -1,0 +1,66 @@
+.systitle{
+    width: 100%;
+    height: 60px;
+    background-color: #009688;
+    color: #fff;
+    /*弹性盒子*/
+    display: flex;
+    /* 两端对齐 */
+    justify-content: space-between;
+    /* 设置圆角，上右下左 顺时针*/
+    border-radius: 10px 10px 0px 0px;
+    
+}
+.systitle h1{
+    /* 左侧内编辑 */
+    padding-left: 50px;
+    font-size: 24px;
+    /* 设置行高，令其垂直居中 */
+    line-height: 60px;
+}
+.systitle div{
+    padding-right: 40px;
+    line-height: 60px;
+}
+.systitle .u-img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    /* margin-top: 10px; */
+    vertical-align: middle;
+    margin-right: 20px;
+}
+.systitle span{
+    display: inline-block;
+    height: 60px;
+}
+.mainpane .left{
+    width:200px;
+    /* 行内不支持宽高，通过display：inline-block */
+    height: 800px;
+    background-color: #282b33;
+    color: #999;
+    float: left;
+}
+.mainpane .left a{
+    /* 行内元素不支持宽高 通过display: inline-block使行内元素支持宽高 */
+    display: inline-block;
+    width: 200px;
+    height: 44px;
+    line-height: 44px;
+    color: #999;
+    /* 无下划线 */
+    text-decoration: none;
+    text-align: center;
+}
+.mainpane .left span{
+    height: 44px;
+    display: inline-block;
+    line-height: 44px;
+    padding-left: 20px;
+}
+.mainpane .right{
+    float: left;
+    width: calc(100% - 200px);
+    
+}
